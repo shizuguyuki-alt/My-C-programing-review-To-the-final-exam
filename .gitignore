@@ -1,0 +1,15 @@
+# --- Obsidian: rewritten on every machine, do NOT sync ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/graph.json
+.trash/
+
+# --- OS junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- temp / lock files ---
+*.tmp
+~$*
